@@ -37,3 +37,4 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 .form-group.checkbox label { display: inline; }
 .error { color: #c5221f; font-size: 14px; margin: 4px 0 0; }
 .inline-form { display: inline; }
+.nav-logout { margin-left: 20px; }
